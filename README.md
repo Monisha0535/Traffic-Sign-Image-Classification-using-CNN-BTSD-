@@ -82,6 +82,12 @@ Pre-trained on ImageNet:
 * Loss curves
 * Confusion matrix
 
+## 📊 Results
+
+| Model        | Validation Accuracy | Test Accuracy |
+|--------------|-------------------|--------------|
+| CNN Model    | 93.5%             | 96%          |
+
 
 
 ##  Run on Colab
