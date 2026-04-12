@@ -102,4 +102,6 @@ https://colab.research.google.com/drive/1zI61f172W3pH9FBSdHVTIF-5pU4wIknN?usp=sh
 * Hyperparameter tuning using validation set
 * Performance comparison across models
 
+##  Course
 
+Image and Video Processing for Autonomous Driving
